@@ -20,8 +20,6 @@ const FooterSection = () => {
                     </h1>
                 </div>
 
-               
-
                 <div className="flex-center gap-5 relative z-10 md:mt-20 mt-5">
                     <div className="social-btn">
                         <img src="./images/yt.svg" alt="" />
@@ -57,9 +55,6 @@ const FooterSection = () => {
                             Updates, Events, and More!
                         </p>
                         <div className="flex justify-between items-center border-b border-[#D9D9D9] py-5 md:mt-10">
-                            {/* The input field and arrow icon for newsletter signup. */}{" "}
-                            {/* A
-          border at the bottom for a clean, modern look. */}
                             <input
                                 type="email"
                                 placeholder="Enter your email"
@@ -71,7 +66,6 @@ const FooterSection = () => {
                 </div>
 
                 <div className="copyright-box">
-                    {/* The final row with copyright and legal links. */}
                     <p>Copyright © 2025 Spylt - All Rights Reserved</p>
                     <div className="flex items-center gap-7">
                         <p>Privacy Policy</p>

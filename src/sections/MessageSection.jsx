@@ -82,7 +82,7 @@ const MessageSection = () => {
                         <div style={{
                             clipPath: "polygon(0 0, 0 0, 0 100%, 0% 100%)",
                         }}
-                        className="msg-text-scroll">
+                            className="msg-text-scroll">
                             <div className="bg-light-brown md:pb-5 pb-3 px-5">
                                 <h2 className='text-red-brown'>Fuel Up</h2>
                             </div>
@@ -96,7 +96,7 @@ const MessageSection = () => {
                     <div className="flex-center md:mt-20 mt-10">
                         <div className="max-w-md px-10 flex-center overflow-hidden">
                             <p>
-                               Blending the rich taste of Hershey’s with a modern twist — sip, savor, and experience milkshakes like never before.
+                                Blending the rich taste of Hershey’s with a modern twist — sip, savor, and experience milkshakes like never before.
                             </p>
                         </div>
                     </div>
