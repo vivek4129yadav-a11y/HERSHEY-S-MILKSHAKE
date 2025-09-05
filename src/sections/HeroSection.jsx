@@ -76,7 +76,7 @@ const HeroSection = () => {
 
                     </h2>
                     <div className="hero-button">
-                        <p>EXPLOR</p>
+                        <p>EXPLORE</p>
                     </div>
                 </div>
             </div>
